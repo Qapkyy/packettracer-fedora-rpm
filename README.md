@@ -7,7 +7,7 @@ Helper script to install Cisco Packet Tracer on Fedora and other Red Hat-based d
 ```bash
     chmod u+x setup.sh
     ./setup.sh Cisco*.deb
-    sudo dnf install packettracer*.rpm
+    sudo dnf install ./packettracer*.rpm
 ```
 
 ## Uninstall
